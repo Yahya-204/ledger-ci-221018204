@@ -1,0 +1,16 @@
+on:
+ push:
+   branches:
+       -main
+     pull_request:
+           branches:
+             -main
+jobs:
+  legder-ci-gate:
+       runs-on: ubunyu-latest
+       steps:
+        -name:checkout repository
+         uses:actions/checkout@v7
+
+        -name:Register CI Gate
+         run:echo"CI gate registered!"
